@@ -1,0 +1,38 @@
+@import "tailwindcss";
+
+@font-face {
+    font-family: font1;
+    src: url('./components/fonts/Lausanne-300.woff2');
+}
+
+@font-face {
+    font-family: font2;
+    src: url('./components/fonts/Lausanne-500.woff2');
+}
+.fullScreenHover::-webkit-scrollbar{
+    display: none;
+}
+.mainX {
+  display: flex;
+  align-items: center;
+  white-space: nowrap;
+  animation: moveAnimation 18s linear infinite;
+}
+
+.mainX > div {
+  display: flex;
+  align-items: center;
+  gap: 4rem;
+  flex-shrink: 0;
+}
+
+@keyframes moveAnimation {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+
